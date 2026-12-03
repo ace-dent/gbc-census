@@ -15,9 +15,9 @@ identifiers:
 url: https://doi.org/10.5281/zenodo.17886467
 repository-code: https://github.com/ace-dent/gbc-census
 abstract: >-
-  Census of Game Boy Color (CGB) devices. Arranged by serial number,
-  this dataset highlights the 6 internal hardware revisions and
-  the external shell designs, released over the product's lifecycle.
+  A global census of Game Boy Color (CGB) devices. Arranged by serial number,
+  this dataset highlights the 6 hardware revisions and various shell designs,
+  released over the product's lifecycle.
 keywords:
   - gameboy
   - game-boy-color
