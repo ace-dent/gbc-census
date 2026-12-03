@@ -6,7 +6,7 @@ This project documents Game Boy Color hardware, and community contributions help
 
 ## How to contribute
 
-- To submit device data or photographs for the census, please open a new Issue using the '[Add your device](https://github.com/ace-dent/gbc-census/issues/new?template=census--add-your-device.md)' template and complete the checklist.
+- To submit device data or photographs for the census, please open a new Issue using the '[Add your device](https://github.com/ace-dent/gbc-census/issues/new?template=add-your-device.md)' template and complete the checklist.
 - For code, documentation or general improvements, feel free to open an Issue to discuss any ideas before submitting a Pull Request.
 
 ## Contributor License Agreement (CLA)
