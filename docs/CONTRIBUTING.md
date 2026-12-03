@@ -1,11 +1,12 @@
 # Contributing
 
-Thanks for your interest in contributing! 🌱  
+Thanks for your interest in contributing! 🌱
+
 This project documents Game Boy Color hardware, and community contributions help make the dataset more complete and accurate.
 
 ## How to contribute
 
-- To submit device data or photographs for the census, please open a new Issue using the '[Add your device](https://github.com/ace-dent/gbc-hw/issues/new?template=census--add-your-device.md)' template and complete the checklist.
+- To submit device data or photographs for the census, please open a new Issue using the '[Add your device](https://github.com/ace-dent/gbc-census/issues/new?template=census--add-your-device.md)' template and complete the checklist.
 - For code, documentation or general improvements, feel free to open an Issue to discuss any ideas before submitting a Pull Request.
 
 ## Contributor License Agreement (CLA)
@@ -22,15 +23,15 @@ To ensure the project can be maintained and distributed in the future, contribut
 
 ## Code of Conduct
 
-Please be respectful and constructive. 
+Please be respectful and constructive.
 
-All contributors are expected to follow our [Code of Conduct](./CODE_OF_CONDUCT.md). In short: let's keep being awesome to each other! 🙏
+All contributors are expected to follow our [Code of Conduct](https://github.com/ace-dent/gbc-census/blob/main/docs/CODE_OF_CONDUCT.md). In short: let's keep being awesome to each other! 🙏
 
 
 <hr>
- 
+
 If you have questions, feel free to open an Issue or contact the maintainer directly.
 
-Thanks for helping preserve Game Boy Color history! 
+Thanks for helping preserve Game Boy Color history!
 
 # 🩷💜💚💛🩵

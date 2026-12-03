@@ -13,7 +13,7 @@ identifiers:
     value: 10.5281/zenodo.17886467
     description: The concept DOI of the work.
 url: https://doi.org/10.5281/zenodo.17886467
-repository-code: https://github.com/ace-dent/gbc-hw/tree/main/gbc-census
+repository-code: https://github.com/ace-dent/gbc-census
 abstract: >-
   Census of Game Boy Color (CGB) devices. Arranged by serial number,
   this dataset highlights the 6 internal hardware revisions and

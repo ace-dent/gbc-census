@@ -13,14 +13,14 @@ The data is sorted by serial number and split by prefix into four CSV files:
 - `CH` series: Made in China, distributed internationally ([here](gbc-census-CH.csv)).
 - `X` series: Promotional units ([here](gbc-census-X.csv)).
 
-I welcome feedback and suggestions, to continue improving the project for everyone. It really motivates me that people enjoy my work. Please keep the data gnomes fed with a [star](https://github.com/ace-dent/gbc-hw/stargazers)! ⭐️
+I welcome feedback and suggestions, to continue improving the project for everyone. It really motivates me that people enjoy my work. Please keep the data gnomes fed with a [star](https://github.com/ace-dent/gbc-census/stargazers)! ⭐️
 
 
 ## Acknowledgements
 
 Thanks to @Gekkio for the Game Boy hardware database ([gbhwdb](https://gbhwdb.gekkio.fi)).
 
-Special thanks to all our [contributors](https://github.com/ace-dent/gbc-hw/graphs/contributors), including: @3615Retro, @Matthaios-Bobolis, @MKatwood, @msinger, @sarspants, @ThibautPlg, @tlayne and more! 🙌
+Special thanks to all our [contributors](https://github.com/ace-dent/gbc-census/graphs/contributors), including: @3615Retro, @Matthaios-Bobolis, @MKatwood, @msinger, @sarspants, @ThibautPlg, @tlayne and more! 🙌
 
 
 ## Legal
