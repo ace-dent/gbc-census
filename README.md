@@ -2,7 +2,12 @@
 
 A global census of Game Boy Color (CGB) devices. Arranged by serial number, this dataset highlights the 6 hardware revisions and various shell designs, released over the product's lifecycle.
 
-<!-- ![A world of Game Boy Color devices!](docs/gbc-mundo.png) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="docs/project-hero-light.png">
+    <img src="docs/project-hero-dark.png" alt="Seven Game Boy Color handhelds in a row, one in each standard shell color.">
+  </picture>
+</p>
 
 <hr>
 
